@@ -135,6 +135,48 @@ Course Selection → Tee Time Booking → Player Invitations → Confirmation Ma
 
 ---
 
+## Business Model & Monetization Strategy
+
+### Revenue Models
+
+#### Phase 1: Consumer SaaS (MVP Validation)
+- **Freemium Model**: Free for basic group coordination, premium features for advanced automation
+- **Subscription Tiers**: $10/month organizer fee for unlimited bookings and advanced features
+- **Validation Goal**: Prove demand-side value and user engagement before B2B pivot
+
+#### Phase 2: B2B2C Platform (Scale)
+- **Per-Booking Fee**: $2-5 per successful booking paid by courses for reduced administrative overhead
+- **SaaS for Courses**: $100-500/month for inventory management dashboard and analytics
+- **Transaction Revenue**: 1-2% cut of booking fees (similar to existing platforms)
+- **Enterprise Golf**: Corporate group coordination, member-guest events, tournament management
+
+#### Phase 3: Strategic Partnerships & Acquisition
+- **Platform Integration**: White-label group coordination for GolfNow, TeeOff, ForeTees
+- **Course Management Systems**: Integration with Supreme Golf, Jonas Club Management
+- **Acquisition Target**: Strategic value for NBC Sports/Golf Channel (GolfNow) or PGA Tour (TeeOff)
+
+### Strategic Value Proposition
+
+#### For Golf Courses
+- **Reduced Admin Overhead**: Systematic confirmation process vs. chaotic individual coordination
+- **Improved Fill Rates**: Better demand forecasting and last-minute optimization
+- **Premium Pricing**: Data insights enable dynamic pricing based on true demand patterns
+- **Customer Retention**: Enhanced group experience drives repeat bookings
+
+#### For Existing Booking Platforms  
+- **Missing Functionality**: Group coordination is the biggest gap in current platforms
+- **Network Effects**: More organized groups → more bookings → platform stickiness
+- **Data Monetization**: Group behavior patterns, course preferences, demand analytics
+- **High Switching Costs**: Once integrated into booking workflow, difficult to replace
+
+### Competitive Moats
+- **First-Mover Advantage**: Systematic approach to established but unaddressed problem
+- **Network Effects**: More courses + more groups = exponentially more valuable
+- **Data Advantage**: Unique insights into group booking behavior and course demand patterns
+- **Integration Complexity**: Deep API integrations with multiple booking systems create barriers
+
+---
+
 ## Success Metrics & KPIs
 
 ### Primary Metrics
@@ -154,11 +196,19 @@ Course Selection → Tee Time Booking → Player Invitations → Confirmation Ma
 ## Implementation Phases
 
 ### Phase 1: Core Booking (MVP)
-- Single course API integration (GolfNow)
-- Basic player management and invitation system
-- Manual course selection and group confirmation
-- SMS/email notifications
-- **Timeline**: 8-10 weeks
+- **Book-First Strategy**: Secure tee time immediately, then manage player confirmations
+- Single course API integration (GolfNow or municipal course)
+- Basic player roster (4-6 regulars + 2-3 backups)
+- Simple confirmation workflow with RSVP deadlines
+- SMS notifications for invites and reminders
+- Cancellation management based on course policies
+- **Timeline**: 6-8 weeks
+
+**MVP Success Criteria:**
+- Successfully book and execute 5 rounds using book-first approach
+- 80%+ group fill rate (4 players per booking)
+- <15% cancellation rate due to insufficient players
+- Reduce organizer coordination time from 2+ hours to <30 minutes per round
 
 ### Phase 2: Automation & Intelligence  
 - Multi-platform API integration
